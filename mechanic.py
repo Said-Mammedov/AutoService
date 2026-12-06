@@ -32,7 +32,6 @@ def open_mechanic_window(username):
     selected_order_id = None
     displayed_orders = []
 
-    # Заголовок
 
     tk.Label(
         mechanic_window,
@@ -50,7 +49,6 @@ def open_mechanic_window(username):
         fg=FG_COLOR
     ).pack(pady=5)
 
-    # Основная часть
 
     main_frame = tk.Frame(mechanic_window, bg=BG_COLOR)
     main_frame.pack(fill="both", expand=True, padx=15, pady=10)
@@ -66,7 +64,6 @@ def open_mechanic_window(username):
         fg=FG_COLOR
     ).pack(pady=5)
 
-    # Поиск по госномеру
 
     tk.Label(
         left_frame,
@@ -108,7 +105,6 @@ def open_mechanic_window(username):
     )
     order_info.pack(fill="x", pady=5)
 
-    # Статус заказа
 
     tk.Label(
         right_frame,
@@ -164,7 +160,6 @@ def open_mechanic_window(username):
         command=change_status
     ).pack(anchor="w", pady=5)
 
-    # Результат осмотра
 
     tk.Label(
         right_frame,
@@ -207,7 +202,6 @@ def open_mechanic_window(username):
         command=save_inspection
     ).pack(anchor="w", pady=5)
 
-    # Ремонтные работы
 
     tk.Label(
         right_frame,
@@ -298,7 +292,6 @@ def open_mechanic_window(username):
         command=complete_task
     ).pack(side="left", padx=3)
 
-    # Запчасти
 
     tk.Label(
         right_frame,
@@ -394,7 +387,6 @@ def open_mechanic_window(username):
         command=remove_part
     ).pack(side="left", padx=3)
 
-    # Общая стоимость
 
     total_label = tk.Label(
         right_frame,
@@ -405,7 +397,6 @@ def open_mechanic_window(username):
     )
     total_label.pack(anchor="w", pady=10)
 
-    # Показ информации о заказе
 
     def show_order(order_id):
 
@@ -441,7 +432,6 @@ def open_mechanic_window(username):
                     order.get("inspection", "")
                 )
 
-                # Работы
 
                 tasks_listbox.delete(0, tk.END)
 
@@ -455,7 +445,6 @@ def open_mechanic_window(username):
 
                     tasks_listbox.insert(tk.END, task_text)
 
-                # Запчасти
 
                 parts_listbox.delete(0, tk.END)
 
@@ -468,7 +457,6 @@ def open_mechanic_window(username):
 
                     parts_listbox.insert(tk.END, part_text)
 
-                # Общая стоимость
 
                 total = calculate_order_total(order)
 
@@ -478,7 +466,6 @@ def open_mechanic_window(username):
 
                 return
 
-    # Поиск и обновление заказов
 
     def normalize_plate(plate):
 
@@ -543,7 +530,6 @@ def open_mechanic_window(username):
         search_entry.delete(0, tk.END)
         refresh_orders()
 
-    # Кнопка поиска
 
     tk.Button(
         left_frame,
@@ -559,7 +545,6 @@ def open_mechanic_window(username):
         lambda event: search_orders()
     )
 
-    # Выбор заказа
 
     def select_order(event):
 
@@ -575,7 +560,6 @@ def open_mechanic_window(username):
 
     orders_listbox.bind("<<ListboxSelect>>", select_order)
 
-    # Управление услугами
 
     def manage_services():
 
@@ -603,7 +587,6 @@ def open_mechanic_window(username):
 
         displayed_services = []
 
-        # Сортировка
 
         sort_var = tk.StringVar()
         sort_var.set("Без сортировки")
@@ -676,7 +659,6 @@ def open_mechanic_window(username):
 
         sort_var.trace_add("write", change_sort)
 
-        # Добавление услуги
 
         def add_new_service():
 
@@ -705,7 +687,6 @@ def open_mechanic_window(username):
             add_service(name, price)
             refresh_services()
 
-        # Изменение услуги
 
         def edit_service():
 
@@ -749,7 +730,6 @@ def open_mechanic_window(username):
             update_service(original_index, name, price)
             refresh_services()
 
-        # Удаление услуги
 
         def remove_service():
 
@@ -776,7 +756,6 @@ def open_mechanic_window(username):
                 delete_service(original_index)
                 refresh_services()
 
-        # Кнопки управления
 
         buttons_frame = tk.Frame(
             services_window,
@@ -810,14 +789,12 @@ def open_mechanic_window(username):
 
         refresh_services()
 
-    # Нижние кнопки
 
     bottom_frame = tk.Frame(
         mechanic_window,
         bg=BG_COLOR
     )
 
-    # Закрепляем панель внизу окна и резервируем для неё место.
 
     bottom_frame.pack(
         side="bottom",

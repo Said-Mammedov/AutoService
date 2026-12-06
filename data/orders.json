@@ -1,0 +1,73 @@
+[
+    {
+        "id": 1,
+        "username": "Said",
+        "car": "Lexus LX570 (10-UH-999)",
+        "service": "Замена масла",
+        "service_price": 45,
+        "status": "Новая заявка",
+        "inspection": "",
+        "tasks": [],
+        "parts": [
+            {
+                "name": "Масляный фильтр",
+                "price": 20.0
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "username": "Test1",
+        "car": "Porshe 911Turbo S (10-AA-100)",
+        "service": "Замена масла",
+        "service_price": 45,
+        "status": "Ожидает деталей",
+        "inspection": "",
+        "tasks": [
+            {
+                "name": "Замена свечи зажигания",
+                "price": 70.0,
+                "status": "Ожидает выполнения"
+            }
+        ],
+        "parts": [
+            {
+                "name": "Масло",
+                "price": 30.0
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "username": "Aylin",
+        "car": "Porshe 911 turbo s (11-AA-111)",
+        "service": "Диагностика двигателя",
+        "service_price": 50,
+        "status": "Новая заявка",
+        "inspection": "",
+        "tasks": [],
+        "parts": []
+    },
+    {
+        "id": 4,
+        "username": "Aylin",
+        "car": "Porshe 911 turbo s (11-AA-111)",
+        "service": "Замена воздушного фильтра",
+        "service_price": 20,
+        "status": "На осмотре",
+        "inspection": "неисправен двигатель",
+        "tasks": [
+            {
+                "name": "Замена масленного фильтра",
+                "price": 500.0,
+                "status": "Ожидает выполнения"
+            }
+        ],
+        "parts": [
+            {
+                "name": "масла фильтра",
+                "price": 200.0
+            }
+        ]
+    }
+]

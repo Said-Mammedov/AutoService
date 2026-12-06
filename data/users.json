@@ -1,0 +1,32 @@
+[
+    {
+        "username": "Said",
+        "password": "Said2010",
+        "role": "client"
+    },
+    {
+        "username": "Mechanic",
+        "password": "123456789",
+        "role": "mechanic"
+    },
+    {
+        "username": "Test1",
+        "password": "12345678",
+        "role": "client"
+    },
+    {
+        "username": "Aylin",
+        "password": "123456",
+        "role": "client"
+    },
+    {
+        "username": "Test3",
+        "password": "12345678",
+        "role": "client"
+    },
+    {
+        "username": "Test4",
+        "password": "12345678",
+        "role": "client"
+    }
+]

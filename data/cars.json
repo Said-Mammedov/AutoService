@@ -1,0 +1,23 @@
+[
+    {
+        "username": "Said",
+        "brand": "Lexus",
+        "model": "LX570",
+        "year": "2013",
+        "plate": "10-UH-999"
+    },
+    {
+        "username": "Test1",
+        "brand": "Porshe",
+        "model": "911Turbo S",
+        "year": "2023",
+        "plate": "10-AA-100"
+    },
+    {
+        "username": "Aylin",
+        "brand": "Porshe",
+        "model": "911 turbo s",
+        "year": "2026",
+        "plate": "11-AA-111"
+    }
+]
